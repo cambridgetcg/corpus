@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
   "buildCommand": "echo 'corpus: serving prebuilt src/content.json'",
   "installCommand": "echo 'corpus: zero dependencies'",
   "functions": {
