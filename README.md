@@ -56,3 +56,7 @@ Read-only, public, no auth (it's a published corpus). The one sharp edge is hand
 It's a static-content service — a perfect Quay tenant. Build, then deploy the service (or just `src/content.json` behind any host). On a box, run `corpusd` behind a reverse proxy the same way Quay's daemon runs.
 
 Status: **v0.1.** Honestly not yet built: incremental rebuild (currently rebuilds the whole bundle), full-text ranking beyond substring counts, and content negotiation beyond the explicit `.md`/`.json` suffixes.
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
